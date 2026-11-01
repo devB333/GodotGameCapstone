@@ -1,0 +1,85 @@
+[gd_scene format=3 uid="uid://dkgaf8te5q820"]
+
+[ext_resource type="FontFile" uid="uid://b13e77ty0628u" path="res://GUI/Fonts/HomeVideo-Regular.ttf" id="1_c4x3w"]
+[ext_resource type="Theme" uid="uid://jvr4eti5065s" path="res://GUI/Themes/menuBarTheme.tres" id="1_g2lub"]
+[ext_resource type="ButtonGroup" uid="uid://dpfuyxlojcepu" path="res://GUI/menuBarGroup.tres" id="2_filuj"]
+
+[sub_resource type="Theme" id="Theme_yc2si"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4flsb"]
+bg_color = Color(1, 0.53333336, 0, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_g2lub"]
+
+[node name="MenuBar" type="Control" unique_id=928691441]
+layout_mode = 3
+anchor_right = 1.0
+anchor_bottom = 0.13900001
+offset_bottom = 557.928
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="." unique_id=1794561882]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 0.14500001
+offset_bottom = 0.039993286
+grow_horizontal = 2
+theme = SubResource("Theme_yc2si")
+theme_override_styles/panel = SubResource("StyleBoxFlat_4flsb")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel" unique_id=1795160603]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.023000002
+anchor_right = 0.96700007
+anchor_bottom = 1.0
+offset_left = 0.5039978
+offset_right = -2.9841309
+offset_bottom = -1.0
+
+[node name="JobsBtn" type="Button" parent="Panel/HBoxContainer" unique_id=971463979]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("1_g2lub")
+theme_override_font_sizes/font_size = 40
+toggle_mode = true
+button_group = ExtResource("2_filuj")
+text = "jobs"
+
+[node name="CluesBtn" type="Button" parent="Panel/HBoxContainer" unique_id=482323286]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("1_g2lub")
+theme_override_colors/font_color = Color(0.10980392, 0.08627451, 0.0627451, 1)
+theme_override_fonts/font = ExtResource("1_c4x3w")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxEmpty_g2lub")
+toggle_mode = true
+button_group = ExtResource("2_filuj")
+text = "clues"
+
+[node name="AugmentBtn" type="Button" parent="Panel/HBoxContainer" unique_id=946669819]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("1_g2lub")
+theme_override_colors/font_color = Color(0.10980392, 0.08627451, 0.0627451, 1)
+theme_override_fonts/font = ExtResource("1_c4x3w")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxEmpty_g2lub")
+toggle_mode = true
+button_group = ExtResource("2_filuj")
+text = "augments"
+
+[node name="SettingsBtn" type="Button" parent="Panel/HBoxContainer" unique_id=995345514]
+layout_mode = 2
+size_flags_horizontal = 3
+theme = ExtResource("1_g2lub")
+theme_override_colors/font_color = Color(0.10980392, 0.08627451, 0.0627451, 1)
+theme_override_fonts/font = ExtResource("1_c4x3w")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxEmpty_g2lub")
+toggle_mode = true
+button_group = ExtResource("2_filuj")
+text = "settings"

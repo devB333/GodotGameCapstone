@@ -1,0 +1,25 @@
+[gd_resource type="Theme" format=3 uid="uid://jvr4eti5065s"]
+
+[ext_resource type="FontFile" uid="uid://b13e77ty0628u" path="res://GUI/Fonts/HomeVideo-Regular.ttf" id="1_4iqaf"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ldfg3"]
+bg_color = Color(0.2395544, 0.1985431, 0.15754691, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_erdiw"]
+bg_color = Color(0.23921569, 0.2, 0.15686275, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_filuj"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kbd61"]
+bg_color = Color(0.10980392, 0.08627451, 0.0627451, 1)
+
+[resource]
+default_font = ExtResource("1_4iqaf")
+Button/colors/font_color = Color(0.10980392, 0.08627451, 0.0627451, 1)
+Button/colors/font_focus_color = Color(1, 0.53333336, 0, 1)
+Button/colors/font_hover_color = Color(1, 0.53333336, 0, 1)
+Button/font_sizes/font_size = 16
+Button/styles/focus = SubResource("StyleBoxFlat_ldfg3")
+Button/styles/hover = SubResource("StyleBoxFlat_erdiw")
+Button/styles/normal = SubResource("StyleBoxEmpty_filuj")
+Button/styles/pressed = SubResource("StyleBoxFlat_kbd61")

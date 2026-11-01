@@ -1,6 +1,7 @@
 using Godot;
 using System;
 
+
 public partial class MenuManager : Node
 {
 	public static MenuManager Instance {get; private set;}
@@ -37,6 +38,8 @@ public partial class MenuManager : Node
 				Input.MouseMode = Input.MouseModeEnum.Captured;
 				GetTree().Paused = false;
 			}	
+			GetViewport().SetInputAsHandled();
+			GD.Print("Menu opt");
 	}
 
 }
