@@ -3,7 +3,7 @@ using System;
 
 public partial class PlayerController : CharacterBody3D
 {
-	public const float Speed = 5.0f;
+	public  float Speed = 5.0f;
 	public const float JumpVelocity = 4.5f;
 	[Export]
 	public float rotationSpeed = 8.0f;
@@ -52,6 +52,11 @@ public partial class PlayerController : CharacterBody3D
 		
 		if(velocity.X!=0 || velocity.Z!=0)
 		{
+			//Checks if sprinting or not
+			if(Input.IsActionPressed("run"))
+				Speed = 7.5f;
+			else
+				Speed = 5.0f;
 			animationPlayer.Play("PlayerAnims/walk");
 			animationPlayer.SpeedScale = 1.6f;
 		}

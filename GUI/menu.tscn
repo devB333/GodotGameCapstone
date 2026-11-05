@@ -1,33 +1,33 @@
 [gd_scene format=3 uid="uid://dothmn63lwyq8"]
 
-[ext_resource type="Shader" uid="uid://dlto04dh66o4q" path="res://GUI/menu.tres" id="1_ldfg3"]
-[ext_resource type="Script" uid="uid://c01xcbhhftoo0" path="res://GUI/Menu.cs" id="1_tvy18"]
-[ext_resource type="FontFile" uid="uid://b13e77ty0628u" path="res://GUI/Fonts/HomeVideo-Regular.ttf" id="3_12752"]
+[ext_resource type="Script" uid="uid://c01xcbhhftoo0" path="res://GUI/Scripts/Menu.cs" id="1_o1bug"]
+[ext_resource type="Shader" uid="uid://bjf46hteanamw" path="res://GUI/vcr.gdshader" id="3_12752"]
 [ext_resource type="PackedScene" uid="uid://dkgaf8te5q820" path="res://GUI/menuBar.tscn" id="4_ldfg3"]
+[ext_resource type="PackedScene" uid="uid://br0amfkfrrlj6" path="res://GUI/agumentsMenu.tscn" id="4_o1bug"]
 
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_skcph"]
-shader = ExtResource("1_ldfg3")
-
-[sub_resource type="ShaderMaterial" id="ShaderMaterial_kmlwc"]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_emr8c"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c4x3w"]
 bg_color = Color(0.10980392, 0.08627451, 0.0627451, 1)
 
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_kmlwc"]
+shader = ExtResource("3_12752")
+shader_parameter/num = 0.0
+shader_parameter/resolution = Vector2(0, 0)
+shader_parameter/time = 0.0
+
 [node name="menu" type="Control" unique_id=272957306]
 process_mode = 3
-visible = false
-material = SubResource("ShaderMaterial_skcph")
+material = SubResource("ShaderMaterial_emr8c")
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_tvy18")
+script = ExtResource("1_o1bug")
 
 [node name="BasePanel" type="Panel" parent="." unique_id=1082093470]
-material = SubResource("ShaderMaterial_kmlwc")
-use_parent_material = true
 layout_mode = 1
 anchors_preset = -1
 anchor_right = 0.99700004
@@ -36,25 +36,29 @@ offset_right = 3.4559326
 offset_bottom = 1.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_c4x3w")
 
+[node name="Control" parent="." unique_id=631028226 instance=ExtResource("4_o1bug")]
+<<<<<<< Updated upstream
+layout_mode = 1
+
 [node name="MenuBar" parent="." unique_id=928691441 instance=ExtResource("4_ldfg3")]
 layout_mode = 1
 
-[node name="ResumeBtn" type="Button" parent="." unique_id=1459832272]
-use_parent_material = true
+[node name="ColorRect" type="ColorRect" parent="." unique_id=132035791]
+material = SubResource("ShaderMaterial_kmlwc")
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 0.39600003
-anchor_top = 0.43
-anchor_right = 0.60400003
-anchor_bottom = 0.57000005
-offset_left = 19.307983
-offset_top = 6.8599854
-offset_right = -19.308044
-offset_bottom = -6.8600464
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_fonts/font = ExtResource("3_12752")
-theme_override_font_sizes/font_size = 60
-text = "Resume"
+=======
+layout_mode = 1
 
-[connection signal="pressed" from="ResumeBtn" to="." method="_on_button_pressed"]
+[node name="MenuBar" parent="." unique_id=928691441 instance=ExtResource("4_ldfg3")]
+layout_mode = 1
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=132035791]
+material = SubResource("ShaderMaterial_kmlwc")
+layout_mode = 1
+anchors_preset = -1
+>>>>>>> Stashed changes
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = 5.0
+mouse_filter = 2
