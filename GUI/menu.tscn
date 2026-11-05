@@ -37,7 +37,6 @@ offset_bottom = 1.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_c4x3w")
 
 [node name="Control" parent="." unique_id=631028226 instance=ExtResource("4_o1bug")]
-<<<<<<< Updated upstream
 layout_mode = 1
 
 [node name="MenuBar" parent="." unique_id=928691441 instance=ExtResource("4_ldfg3")]
@@ -47,17 +46,6 @@ layout_mode = 1
 material = SubResource("ShaderMaterial_kmlwc")
 layout_mode = 1
 anchors_preset = -1
-=======
-layout_mode = 1
-
-[node name="MenuBar" parent="." unique_id=928691441 instance=ExtResource("4_ldfg3")]
-layout_mode = 1
-
-[node name="ColorRect" type="ColorRect" parent="." unique_id=132035791]
-material = SubResource("ShaderMaterial_kmlwc")
-layout_mode = 1
-anchors_preset = -1
->>>>>>> Stashed changes
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_bottom = 5.0
