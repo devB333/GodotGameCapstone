@@ -1,0 +1,155 @@
+[gd_scene format=3 uid="uid://br0amfkfrrlj6"]
+
+[ext_resource type="Texture2D" uid="uid://dmhd2361aibw" path="res://Assests/RetroUrban/Textures/dirt.png" id="1_afr2a"]
+[ext_resource type="ButtonGroup" uid="uid://boxdks88gsenp" path="res://GUI/augmentBrainParts.tres" id="1_fqqmp"]
+[ext_resource type="Script" uid="uid://b7mq8lqn1vnc7" path="res://GUI/Scripts/AgumentsMenu.cs" id="1_kn2v7"]
+[ext_resource type="Texture2D" uid="uid://llkpkt5y1nqe" path="res://GUI/Textures/brain_1_pixel.png" id="2_0o5u4"]
+[ext_resource type="Texture2D" uid="uid://wugc5cxiwf6g" path="res://Assests/RetroUrban/Textures/metal.png" id="2_8dk4c"]
+[ext_resource type="Texture2D" uid="uid://dcvcf3jufny4u" path="res://Assests/RetroUrban/Textures/grass.png" id="2_fqqmp"]
+[ext_resource type="Texture2D" uid="uid://b3l3em83grgtc" path="res://Assests/RetroUrban/Textures/planks.png" id="5_5b4ii"]
+[ext_resource type="FontFile" uid="uid://jroi8uyudgow" path="res://GUI/Fonts/HomeVideo-Bold.ttf" id="6_gelg5"]
+
+[node name="Control" type="Control" unique_id=631028226]
+layout_mode = 3
+anchor_top = 0.16100001
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -6.3280106
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+script = ExtResource("1_kn2v7")
+
+[node name="LimbicReception" type="TextureButton" parent="." unique_id=524674449]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.56700003
+anchor_top = 0.011000001
+anchor_right = 1.0
+anchor_bottom = 0.19900002
+offset_left = -0.184021
+offset_top = -0.050008297
+offset_right = 333.0
+offset_bottom = -0.062026978
+grow_horizontal = 2
+toggle_mode = true
+button_group = ExtResource("1_fqqmp")
+texture_normal = ExtResource("2_0o5u4")
+texture_pressed = ExtResource("2_fqqmp")
+texture_hover = ExtResource("2_8dk4c")
+texture_focused = ExtResource("5_5b4ii")
+ignore_texture_size = true
+stretch_mode = 6
+
+[node name="Reptile" type="TextureButton" parent="." unique_id=538646724]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.568
+anchor_top = 0.231
+anchor_right = 1.0
+anchor_bottom = 0.347
+offset_left = -0.33599854
+offset_top = -0.05000305
+offset_right = 266.0
+offset_bottom = 0.1499939
+toggle_mode = true
+button_group = ExtResource("1_fqqmp")
+texture_normal = ExtResource("1_afr2a")
+texture_pressed = ExtResource("2_fqqmp")
+texture_hover = ExtResource("2_8dk4c")
+texture_focused = ExtResource("5_5b4ii")
+stretch_mode = 6
+
+[node name="OccipitalReconnaissance" type="TextureButton" parent="." unique_id=890183507]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.569
+anchor_top = 0.38500002
+anchor_right = 1.0
+anchor_bottom = 0.50200003
+offset_left = -0.4880371
+offset_top = 0.24998474
+offset_right = 269.0
+offset_bottom = -0.1000061
+toggle_mode = true
+button_group = ExtResource("1_fqqmp")
+texture_normal = ExtResource("1_afr2a")
+texture_pressed = ExtResource("2_fqqmp")
+texture_hover = ExtResource("2_8dk4c")
+texture_focused = ExtResource("5_5b4ii")
+stretch_mode = 6
+
+[node name="CognitiveReserve" type="TextureButton" parent="." unique_id=1100931855]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.568
+anchor_top = 0.52500004
+anchor_right = 1.0
+anchor_bottom = 0.64500004
+offset_left = -0.33599854
+offset_top = 2.2499695
+offset_right = 269.0
+offset_bottom = 0.24996948
+toggle_mode = true
+button_group = ExtResource("1_fqqmp")
+texture_normal = ExtResource("1_afr2a")
+texture_pressed = ExtResource("2_fqqmp")
+texture_hover = ExtResource("2_8dk4c")
+texture_focused = ExtResource("5_5b4ii")
+stretch_mode = 6
+
+[node name="SynapticTension" type="TextureButton" parent="." unique_id=868306055]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.569
+anchor_top = 0.66700006
+anchor_right = 1.0
+anchor_bottom = 0.77500004
+offset_left = -0.4880371
+offset_top = 0.14996338
+offset_right = 270.0
+offset_bottom = 4.7499695
+toggle_mode = true
+button_group = ExtResource("1_fqqmp")
+texture_normal = ExtResource("1_afr2a")
+texture_pressed = ExtResource("2_fqqmp")
+texture_hover = ExtResource("2_8dk4c")
+texture_focused = ExtResource("5_5b4ii")
+stretch_mode = 6
+
+[node name="CerebralDatabase" type="TextureButton" parent="." unique_id=1333729918]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.569
+anchor_top = 0.80200005
+anchor_right = 1.0
+anchor_bottom = 0.91800004
+offset_left = 0.5119629
+offset_top = -0.10003662
+offset_right = 272.0
+offset_bottom = 0.099975586
+toggle_mode = true
+button_group = ExtResource("1_fqqmp")
+texture_normal = ExtResource("1_afr2a")
+texture_pressed = ExtResource("2_fqqmp")
+texture_hover = ExtResource("2_8dk4c")
+texture_focused = ExtResource("5_5b4ii")
+stretch_mode = 6
+
+[node name="Label" type="Label" parent="." unique_id=865718393]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.030000001
+anchor_top = 0.07300001
+anchor_right = 0.45800003
+anchor_bottom = 0.185
+offset_left = 0.43999863
+offset_top = -0.15001297
+offset_right = 2.3839722
+offset_bottom = 0.06300354
+theme_override_colors/font_color = Color(1, 0.53333336, 0, 1)
+theme_override_fonts/font = ExtResource("6_gelg5")
+theme_override_font_sizes/font_size = 40
+text = "Reptile"
+horizontal_alignment = 1
+vertical_alignment = 1
