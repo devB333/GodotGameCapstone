@@ -1,0 +1,7 @@
+C:\Users\djb20\Godot\gameProj\addons\YarnSpinner-Godot\SourceGenerator\bin\Debug\netstandard2.0\YarnSpinnerGodot.SourceCodeGenerator.deps.json
+C:\Users\djb20\Godot\gameProj\addons\YarnSpinner-Godot\SourceGenerator\bin\Debug\netstandard2.0\YarnSpinnerGodot.SourceCodeGenerator.dll
+C:\Users\djb20\Godot\gameProj\addons\YarnSpinner-Godot\SourceGenerator\obj\Debug\netstandard2.0\YarnSpinnerGodotSourceGenerator.csproj.AssemblyReference.cache
+C:\Users\djb20\Godot\gameProj\addons\YarnSpinner-Godot\SourceGenerator\obj\Debug\netstandard2.0\YarnSpinnerGodotSourceGenerator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\djb20\Godot\gameProj\addons\YarnSpinner-Godot\SourceGenerator\obj\Debug\netstandard2.0\YarnSpinnerGodotSourceGenerator.csproj.CoreCompileInputs.cache
+C:\Users\djb20\Godot\gameProj\addons\YarnSpinner-Godot\SourceGenerator\obj\Debug\netstandard2.0\YarnSpinnerGodotSourceGenerator.sourcelink.json
+C:\Users\djb20\Godot\gameProj\addons\YarnSpinner-Godot\SourceGenerator\obj\Debug\netstandard2.0\YarnSpinnerGodot.SourceCodeGenerator.dll
