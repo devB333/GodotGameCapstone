@@ -7,6 +7,8 @@ public partial class MenuManager : Node
 	public static MenuManager Instance {get; private set;}
 	public bool IsMenuOpen {get; set;}
 
+	public PackedScene[] MenuScenes {get;set;}
+
 	// Called when the node enters the scene tree for the first time.
 	public override void _Ready()
 	{
@@ -37,7 +39,6 @@ public partial class MenuManager : Node
 				GetTree().Paused = false;
 			}	
 			GetViewport().SetInputAsHandled();
-			GD.Print("Menu opt");
 	}
 
 }

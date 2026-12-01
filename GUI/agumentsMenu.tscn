@@ -9,6 +9,9 @@
 [ext_resource type="Texture2D" uid="uid://b3l3em83grgtc" path="res://Assests/RetroUrban/Textures/planks.png" id="5_5b4ii"]
 [ext_resource type="FontFile" uid="uid://jroi8uyudgow" path="res://GUI/Fonts/HomeVideo-Bold.ttf" id="6_gelg5"]
 
+[sub_resource type="CanvasTexture" id="CanvasTexture_kn2v7"]
+diffuse_texture = ExtResource("2_0o5u4")
+
 [node name="Control" type="Control" unique_id=631028226]
 layout_mode = 3
 anchor_top = 0.16100001
@@ -20,66 +23,68 @@ grow_vertical = 2
 mouse_filter = 1
 script = ExtResource("1_kn2v7")
 
-[node name="LimbicReception" type="TextureButton" parent="." unique_id=524674449]
+[node name="Lim" type="TextureButton" parent="." unique_id=524674449]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.56700003
 anchor_top = 0.011000001
 anchor_right = 1.0
 anchor_bottom = 0.19900002
-offset_left = -0.184021
-offset_top = -0.050008297
-offset_right = 333.0
-offset_bottom = -0.062026978
+offset_left = 0.815979
+offset_top = 3.9499993
+offset_right = 99.625
+offset_bottom = -15.450005
 grow_horizontal = 2
 toggle_mode = true
 button_group = ExtResource("1_fqqmp")
 texture_normal = ExtResource("2_0o5u4")
-texture_pressed = ExtResource("2_fqqmp")
+texture_pressed = ExtResource("2_0o5u4")
 texture_hover = ExtResource("2_8dk4c")
 texture_focused = ExtResource("5_5b4ii")
 ignore_texture_size = true
 stretch_mode = 6
 
-[node name="Reptile" type="TextureButton" parent="." unique_id=538646724]
+[node name="Rep" type="TextureButton" parent="." unique_id=538646724]
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 0.568
-anchor_top = 0.231
+anchor_left = 0.563
+anchor_top = 0.185
 anchor_right = 1.0
-anchor_bottom = 0.347
-offset_left = -0.33599854
-offset_top = -0.05000305
-offset_right = 266.0
-offset_bottom = 0.1499939
+anchor_bottom = 0.333
+offset_left = 0.4239502
+offset_top = -1.75
+offset_right = 65.42432
+offset_bottom = -0.15000916
 toggle_mode = true
 button_group = ExtResource("1_fqqmp")
-texture_normal = ExtResource("1_afr2a")
-texture_pressed = ExtResource("2_fqqmp")
+texture_normal = ExtResource("2_0o5u4")
+texture_pressed = ExtResource("2_0o5u4")
 texture_hover = ExtResource("2_8dk4c")
 texture_focused = ExtResource("5_5b4ii")
+ignore_texture_size = true
 stretch_mode = 6
 
-[node name="OccipitalReconnaissance" type="TextureButton" parent="." unique_id=890183507]
+[node name="Occ" type="TextureButton" parent="." unique_id=890183507]
 layout_mode = 1
 anchors_preset = -1
-anchor_left = 0.569
-anchor_top = 0.38500002
+anchor_left = 0.573
+anchor_top = 0.33600003
 anchor_right = 1.0
-anchor_bottom = 0.50200003
-offset_left = -0.4880371
-offset_top = 0.24998474
-offset_right = 269.0
-offset_bottom = -0.1000061
+anchor_bottom = 0.47500002
+offset_left = -0.0960083
+offset_top = 0.19998169
+offset_right = 71.87085
+offset_bottom = -0.25
 toggle_mode = true
 button_group = ExtResource("1_fqqmp")
-texture_normal = ExtResource("1_afr2a")
-texture_pressed = ExtResource("2_fqqmp")
+texture_normal = ExtResource("2_0o5u4")
+texture_pressed = SubResource("CanvasTexture_kn2v7")
 texture_hover = ExtResource("2_8dk4c")
 texture_focused = ExtResource("5_5b4ii")
+ignore_texture_size = true
 stretch_mode = 6
 
-[node name="CognitiveReserve" type="TextureButton" parent="." unique_id=1100931855]
+[node name="Cog" type="TextureButton" parent="." unique_id=1100931855]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.568
@@ -98,7 +103,7 @@ texture_hover = ExtResource("2_8dk4c")
 texture_focused = ExtResource("5_5b4ii")
 stretch_mode = 6
 
-[node name="SynapticTension" type="TextureButton" parent="." unique_id=868306055]
+[node name="Syn" type="TextureButton" parent="." unique_id=868306055]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.569
@@ -117,7 +122,7 @@ texture_hover = ExtResource("2_8dk4c")
 texture_focused = ExtResource("5_5b4ii")
 stretch_mode = 6
 
-[node name="CerebralDatabase" type="TextureButton" parent="." unique_id=1333729918]
+[node name="Cer" type="TextureButton" parent="." unique_id=1333729918]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.569
@@ -136,7 +141,7 @@ texture_hover = ExtResource("2_8dk4c")
 texture_focused = ExtResource("5_5b4ii")
 stretch_mode = 6
 
-[node name="Label" type="Label" parent="." unique_id=865718393]
+[node name="AugName" type="Label" parent="." unique_id=865718393]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.030000001
@@ -150,6 +155,5 @@ offset_bottom = 0.06300354
 theme_override_colors/font_color = Color(1, 0.53333336, 0, 1)
 theme_override_fonts/font = ExtResource("6_gelg5")
 theme_override_font_sizes/font_size = 40
-text = "Reptile"
 horizontal_alignment = 1
 vertical_alignment = 1

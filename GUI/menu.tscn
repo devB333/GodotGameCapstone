@@ -2,8 +2,11 @@
 
 [ext_resource type="Script" uid="uid://c01xcbhhftoo0" path="res://GUI/Scripts/Menu.cs" id="1_o1bug"]
 [ext_resource type="Shader" uid="uid://bjf46hteanamw" path="res://GUI/vcr.gdshader" id="3_12752"]
+[ext_resource type="PackedScene" uid="uid://c73tq204at2tu" path="res://GUI/jobsMenu.tscn" id="4_bi43m"]
 [ext_resource type="PackedScene" uid="uid://dkgaf8te5q820" path="res://GUI/menuBar.tscn" id="4_ldfg3"]
 [ext_resource type="PackedScene" uid="uid://br0amfkfrrlj6" path="res://GUI/agumentsMenu.tscn" id="4_o1bug"]
+[ext_resource type="PackedScene" uid="uid://oej35klqgtkg" path="res://GUI/cluesMenu.tscn" id="5_oy63e"]
+[ext_resource type="PackedScene" uid="uid://bxpl7g1noqwcj" path="res://GUI/settingsMenu.tscn" id="6_ar3vo"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_emr8c"]
 
@@ -42,6 +45,20 @@ layout_mode = 1
 [node name="argumentsMenu" parent="." unique_id=631028226 instance=ExtResource("4_o1bug")]
 layout_mode = 1
 mouse_filter = 0
+
+[node name="jobsMenu" parent="." unique_id=2083492520 instance=ExtResource("4_bi43m")]
+visible = false
+layout_mode = 1
+
+[node name="cluesMenu" parent="." unique_id=1640972143 instance=ExtResource("5_oy63e")]
+visible = false
+layout_mode = 1
+
+[node name="settingsMenu" parent="." unique_id=1141281544 instance=ExtResource("6_ar3vo")]
+visible = false
+layout_mode = 1
+offset_top = 79.47401
+offset_bottom = 84.61804
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=132035791]
 material = SubResource("ShaderMaterial_kmlwc")

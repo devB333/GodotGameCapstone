@@ -3,6 +3,13 @@
 [ext_resource type="FontFile" uid="uid://b13e77ty0628u" path="res://GUI/Fonts/HomeVideo-Regular.ttf" id="1_c4x3w"]
 [ext_resource type="Theme" uid="uid://jvr4eti5065s" path="res://GUI/Themes/menuBarTheme.tres" id="1_g2lub"]
 [ext_resource type="ButtonGroup" uid="uid://dpfuyxlojcepu" path="res://GUI/menuBarGroup.tres" id="2_filuj"]
+[ext_resource type="Script" uid="uid://b0g541wt6ybba" path="res://GUI/Scripts/JobsTabBtn.cs" id="3_8pgrc"]
+[ext_resource type="Script" uid="uid://bndrqgoj68agl" path="res://GUI/Scripts/AugmentsTabBtn.cs" id="4_ipjnl"]
+[ext_resource type="Script" uid="uid://dph7hhxsvntbf" path="res://GUI/Scripts/States/OpenTab.cs" id="5_d5ut4"]
+[ext_resource type="Script" uid="uid://cyu8gl43rwgal" path="res://GUI/Scripts/States/CloseTab.cs" id="6_krvav"]
+[ext_resource type="Script" uid="uid://b5uides66ntep" path="res://GUI/Scripts/CluesTabBtn.cs" id="7_pw81a"]
+[ext_resource type="Script" uid="uid://dwyhp38k46b0m" path="res://GUI/Scripts/SettingsTabBtn.cs" id="9_tfgkd"]
+[ext_resource type="Script" uid="uid://ccvyjb5dtnbcn" path="res://Scripts/State/GlobalState/GlobalStateRegistry.cs" id="10_pw81a"]
 
 [sub_resource type="Theme" id="Theme_yc2si"]
 
@@ -45,7 +52,7 @@ grow_vertical = 2
 layout_mode = 2
 alignment = 1
 
-[node name="JobsBtn" type="Button" parent="Panel/MarginContainer/HBoxContainer" unique_id=971463979]
+[node name="JobsBtn" type="Button" parent="Panel/MarginContainer/HBoxContainer" unique_id=971463979 node_paths=PackedStringArray("states")]
 layout_mode = 2
 size_flags_horizontal = 3
 theme = ExtResource("1_g2lub")
@@ -53,8 +60,18 @@ theme_override_font_sizes/font_size = 40
 toggle_mode = true
 button_group = ExtResource("2_filuj")
 text = "jobs"
+script = ExtResource("3_8pgrc")
+states = [NodePath("State/OpenTab"), NodePath("State/CloseTab")]
 
-[node name="CluesBtn" type="Button" parent="Panel/MarginContainer/HBoxContainer" unique_id=482323286]
+[node name="State" type="Node" parent="Panel/MarginContainer/HBoxContainer/JobsBtn" unique_id=637722364]
+
+[node name="OpenTab" type="Node" parent="Panel/MarginContainer/HBoxContainer/JobsBtn/State" unique_id=1976389661]
+script = ExtResource("5_d5ut4")
+
+[node name="CloseTab" type="Node" parent="Panel/MarginContainer/HBoxContainer/JobsBtn/State" unique_id=1306911880]
+script = ExtResource("6_krvav")
+
+[node name="CluesBtn" type="Button" parent="Panel/MarginContainer/HBoxContainer" unique_id=482323286 node_paths=PackedStringArray("states")]
 layout_mode = 2
 size_flags_horizontal = 3
 theme = ExtResource("1_g2lub")
@@ -65,8 +82,18 @@ theme_override_styles/normal = SubResource("StyleBoxEmpty_g2lub")
 toggle_mode = true
 button_group = ExtResource("2_filuj")
 text = "clues"
+script = ExtResource("7_pw81a")
+states = [NodePath("State/OpenTab"), NodePath("State/CloseTab")]
 
-[node name="AugmentBtn" type="Button" parent="Panel/MarginContainer/HBoxContainer" unique_id=946669819]
+[node name="State" type="Node" parent="Panel/MarginContainer/HBoxContainer/CluesBtn" unique_id=1404521304]
+
+[node name="OpenTab" type="Node" parent="Panel/MarginContainer/HBoxContainer/CluesBtn/State" unique_id=42813238]
+script = ExtResource("5_d5ut4")
+
+[node name="CloseTab" type="Node" parent="Panel/MarginContainer/HBoxContainer/CluesBtn/State" unique_id=1787528424]
+script = ExtResource("6_krvav")
+
+[node name="AugmentsBtn" type="Button" parent="Panel/MarginContainer/HBoxContainer" unique_id=946669819 node_paths=PackedStringArray("states")]
 layout_mode = 2
 size_flags_horizontal = 3
 theme = ExtResource("1_g2lub")
@@ -77,8 +104,18 @@ theme_override_styles/normal = SubResource("StyleBoxEmpty_g2lub")
 toggle_mode = true
 button_group = ExtResource("2_filuj")
 text = "augments"
+script = ExtResource("4_ipjnl")
+states = [NodePath("State/OpenTab"), NodePath("State/CloseTab")]
 
-[node name="SettingsBtn" type="Button" parent="Panel/MarginContainer/HBoxContainer" unique_id=995345514]
+[node name="State" type="Node" parent="Panel/MarginContainer/HBoxContainer/AugmentsBtn" unique_id=1066998095]
+
+[node name="OpenTab" type="Node" parent="Panel/MarginContainer/HBoxContainer/AugmentsBtn/State" unique_id=1645208237]
+script = ExtResource("5_d5ut4")
+
+[node name="CloseTab" type="Node" parent="Panel/MarginContainer/HBoxContainer/AugmentsBtn/State" unique_id=1769300841]
+script = ExtResource("6_krvav")
+
+[node name="SettingsBtn" type="Button" parent="Panel/MarginContainer/HBoxContainer" unique_id=995345514 node_paths=PackedStringArray("states")]
 layout_mode = 2
 size_flags_horizontal = 3
 theme = ExtResource("1_g2lub")
@@ -89,6 +126,16 @@ theme_override_styles/normal = SubResource("StyleBoxEmpty_g2lub")
 toggle_mode = true
 button_group = ExtResource("2_filuj")
 text = "settings"
+script = ExtResource("9_tfgkd")
+states = [NodePath("State/OpenTab"), NodePath("State/CloseTab")]
+
+[node name="State" type="Node" parent="Panel/MarginContainer/HBoxContainer/SettingsBtn" unique_id=1941777420]
+
+[node name="OpenTab" type="Node" parent="Panel/MarginContainer/HBoxContainer/SettingsBtn/State" unique_id=29774138]
+script = ExtResource("5_d5ut4")
+
+[node name="CloseTab" type="Node" parent="Panel/MarginContainer/HBoxContainer/SettingsBtn/State" unique_id=1022685495]
+script = ExtResource("6_krvav")
 
 [node name="BackBtn" type="Button" parent="Panel" unique_id=1803338386]
 layout_mode = 1
@@ -99,3 +146,6 @@ offset_right = -0.36000443
 offset_bottom = 0.00799942
 theme = ExtResource("1_g2lub")
 text = "Back"
+
+[node name="Node" type="Node" parent="." unique_id=1549380513]
+script = ExtResource("10_pw81a")

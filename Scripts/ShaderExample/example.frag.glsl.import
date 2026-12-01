@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://d018ss4rtii7a"
+path="res://.godot/imported/example.frag.glsl-98c56aabac4f06a975dca5adeac1497a.res"
+
+[deps]
+
+source_file="res://Scripts/ShaderExample/example.frag.glsl"
+dest_files=["res://.godot/imported/example.frag.glsl-98c56aabac4f06a975dca5adeac1497a.res"]
+
+[params]
+
